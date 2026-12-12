@@ -3,6 +3,10 @@
 require "opencdd"
 require "pathname"
 require "rspec/its"
+# Dir.tmpdir lives in tmpdir, and public_fixture below runs while this
+# file loads: without the require it raises NoMethodError, the rescue
+# hands back a /nonexistent path, and every fixture-backed example fails.
+require "tmpdir"
 
 # OpenCDD-authored reference material, committed in this repo.
 REFERENCE_DOCS = Pathname.new(File.expand_path("../reference-docs", __dir__))
