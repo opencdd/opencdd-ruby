@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
   spec.bindir = "bin"
   spec.executables = []
 
-  spec.add_dependency "roo",         "~> 2.10"
+  spec.add_dependency "roo",         "~> 3.0"
   spec.add_dependency "rubyzip",     ">= 2.3"
   spec.add_dependency "spreadsheet",  "~> 1.3"
   spec.add_dependency "caxlsx",      "~> 4.5"
@@ -43,7 +43,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "bigdecimal",  ">= 3.1"
   spec.add_dependency "csv",         "~> 3.3"
   spec.add_dependency "lutaml", "~> 0.12.0"
-  spec.add_dependency "lutaml-store", "~> 0.2"
+  spec.add_dependency "lutaml-store", "~> 0.3"
 
   spec.add_development_dependency "rake",      "~> 13.0"
   spec.add_development_dependency "rspec",     "~> 3.13"
